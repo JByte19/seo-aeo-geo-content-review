@@ -1,0 +1,23 @@
+{
+  "name": "seo-aeo-geo-content-review",
+  "version": "1.0.0",
+  "description": "Audit blog posts and articles for SEO, AEO, GEO, E-E-A-T, and AI-search citability — produces an honest scorecard, gap analysis, and a prioritized fix plan.",
+  "author": {
+    "name": "JByte19"
+  },
+  "homepage": "https://github.com/JByte19/seo-aeo-geo-content-review",
+  "repository": "https://github.com/JByte19/seo-aeo-geo-content-review",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "aeo",
+    "geo",
+    "content-review",
+    "content-audit",
+    "eeat",
+    "ai-search",
+    "ai-overviews",
+    "answer-engine-optimization",
+    "generative-engine-optimization"
+  ]
+}
